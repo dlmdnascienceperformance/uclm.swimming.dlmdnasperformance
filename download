@@ -1,0 +1,6 @@
+# NUNCA subir a GitHub: credenciales y datos en claro
+private/
+credenciales.csv
+data.json
+*.xlsx
+__pycache__/
